@@ -1,0 +1,11 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: "Number Systems: A Practical Guide"
+  structure:
+    - type: space
+      key: space-number-systems
+      title: Number Systems Guide
+      path: number-systems
+      default: true
+      content:
+        directory: ./guide
